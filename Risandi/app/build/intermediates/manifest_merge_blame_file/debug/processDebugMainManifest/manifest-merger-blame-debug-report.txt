@@ -1,0 +1,252 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.risandi.app"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-feature
+11-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:5:5-87
+12        android:name="android.hardware.usb.host"
+12-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:5:19-59
+13        android:required="false" />
+13-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:5:60-84
+14
+15    <uses-permission android:name="android.permission.INTERNET" />
+15-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:6:5-67
+15-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:6:22-64
+16    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+16-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:7:5-79
+16-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:7:22-76
+17    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+17-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:8:5-76
+17-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:8:22-73
+18    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+18-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:9:5-77
+18-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:9:22-74
+19    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+19-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:10:5-89
+19-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:10:22-86
+20    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+20-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:11:5-92
+20-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:11:22-89
+21    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+21-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:12:5-77
+21-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:12:22-74
+22    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+22-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:13:5-78
+22-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:13:22-75
+23    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+23-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:14:5-71
+23-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:14:22-68
+24    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+24-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:15:5-79
+24-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:15:22-76
+25    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+25-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:16:5-81
+25-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:16:22-78
+26    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+26-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:17:5-75
+26-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:17:22-72
+27    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+27-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:18:5-76
+27-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:18:22-73
+28    <uses-permission
+28-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:19:5-107
+29        android:name="android.permission.READ_EXTERNAL_STORAGE"
+29-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:19:22-77
+30        android:maxSdkVersion="32" />
+30-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:19:78-104
+31    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+31-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:20:5-119
+31-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:20:22-74
+32
+33    <permission
+33-->[androidx.core:core:1.13.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\f2ace77347d30e8cf7fba59cae147197\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+34        android:name="com.risandi.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+34-->[androidx.core:core:1.13.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\f2ace77347d30e8cf7fba59cae147197\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+35        android:protectionLevel="signature" />
+35-->[androidx.core:core:1.13.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\f2ace77347d30e8cf7fba59cae147197\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+36
+37    <uses-permission android:name="com.risandi.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+37-->[androidx.core:core:1.13.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\f2ace77347d30e8cf7fba59cae147197\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+37-->[androidx.core:core:1.13.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\f2ace77347d30e8cf7fba59cae147197\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+38    <uses-permission android:name="moe.shizuku.manager.permission.API_V23" />
+38-->[dev.rikka.shizuku:provider:13.1.5] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\2bc01b50e44f2dfdb44d574e960bc4ec\transformed\provider-13.1.5\AndroidManifest.xml:8:5-78
+38-->[dev.rikka.shizuku:provider:13.1.5] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\2bc01b50e44f2dfdb44d574e960bc4ec\transformed\provider-13.1.5\AndroidManifest.xml:8:22-75
+39
+40    <application
+40-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:22:5-69:19
+41        android:allowBackup="true"
+41-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:23:9-35
+42        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+42-->[androidx.core:core:1.13.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\f2ace77347d30e8cf7fba59cae147197\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+43        android:debuggable="true"
+44        android:extractNativeLibs="false"
+45        android:label="Risandi"
+45-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:24:9-32
+46        android:supportsRtl="true"
+46-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:25:9-35
+47        android:theme="@android:style/Theme.Material.NoActionBar"
+47-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:27:9-66
+48        android:usesCleartextTraffic="true" >
+48-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:26:9-44
+49        <activity
+49-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:29:9-37:20
+50            android:name="com.risandi.app.MainActivity"
+50-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:30:13-41
+51            android:configChanges="orientation|screenSize|keyboardHidden"
+51-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:32:13-74
+52            android:exported="true" >
+52-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:31:13-36
+53            <intent-filter>
+53-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:33:13-36:29
+54                <action android:name="android.intent.action.MAIN" />
+54-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:34:17-69
+54-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:34:25-66
+55
+56                <category android:name="android.intent.category.LAUNCHER" />
+56-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:35:17-77
+56-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:35:27-74
+57            </intent-filter>
+58        </activity>
+59
+60        <service
+60-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:39:9-48:19
+61            android:name="com.risandi.app.RisandiPcapVpnService"
+61-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:40:13-50
+62            android:exported="false"
+62-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:41:13-37
+63            android:foregroundServiceType="specialUse"
+63-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:43:13-55
+64            android:permission="android.permission.BIND_VPN_SERVICE" >
+64-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:42:13-69
+65            <intent-filter>
+65-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:44:13-46:29
+66                <action android:name="android.net.VpnService" />
+66-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:45:17-65
+66-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:45:25-62
+67            </intent-filter>
+68
+69            <property
+69-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:47:13-110
+70                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+70-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:47:23-82
+71                android:value="pcap_vpn" />
+71-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:47:83-107
+72        </service>
+73        <service
+73-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:50:9-55:19
+74            android:name="com.risandi.app.FloatingJitterService"
+74-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:51:13-50
+75            android:exported="false"
+75-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:52:13-37
+76            android:foregroundServiceType="specialUse" >
+76-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:53:13-55
+77            <property
+77-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:47:13-110
+78                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+78-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:47:23-82
+79                android:value="floating_hud" />
+79-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:47:83-107
+80        </service>
+81        <service
+81-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:57:9-60:61
+82            android:name="com.risandi.app.MusicService"
+82-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:58:13-41
+83            android:exported="false"
+83-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:59:13-37
+84            android:foregroundServiceType="mediaPlayback" />
+84-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:60:13-58
+85
+86        <provider
+87            android:name="rikka.shizuku.ShizukuProvider"
+87-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:63:13-57
+88            android:authorities="com.risandi.app.shizuku"
+88-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:64:13-59
+89            android:enabled="true"
+89-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:65:13-35
+90            android:exported="true"
+90-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:66:13-36
+91            android:multiprocess="false"
+91-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:67:13-41
+92            android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" />
+92-->C:\Users\Administrator\Downloads\Risandi\app\src\main\AndroidManifest.xml:68:13-79
+93        <provider
+93-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\fbc54280f7c42a63c4105f0fde57dccf\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+94            android:name="androidx.startup.InitializationProvider"
+94-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\fbc54280f7c42a63c4105f0fde57dccf\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+95            android:authorities="com.risandi.app.androidx-startup"
+95-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\fbc54280f7c42a63c4105f0fde57dccf\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+96            android:exported="false" >
+96-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\fbc54280f7c42a63c4105f0fde57dccf\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+97            <meta-data
+97-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\fbc54280f7c42a63c4105f0fde57dccf\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+98                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+98-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\fbc54280f7c42a63c4105f0fde57dccf\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+99                android:value="androidx.startup" />
+99-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\fbc54280f7c42a63c4105f0fde57dccf\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+100            <meta-data
+100-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\c53d5fe088b7db88962e5c6bfb86d3bd\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+101                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+101-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\c53d5fe088b7db88962e5c6bfb86d3bd\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+102                android:value="androidx.startup" />
+102-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\c53d5fe088b7db88962e5c6bfb86d3bd\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+103            <meta-data
+103-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\e07a52c7cfd749df660dabccf3462a77\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+104                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+104-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\e07a52c7cfd749df660dabccf3462a77\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+105                android:value="androidx.startup" />
+105-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\e07a52c7cfd749df660dabccf3462a77\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+106        </provider>
+107
+108        <meta-data
+108-->[dev.rikka.shizuku:provider:13.1.5] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\2bc01b50e44f2dfdb44d574e960bc4ec\transformed\provider-13.1.5\AndroidManifest.xml:11:9-13:36
+109            android:name="moe.shizuku.client.V3_SUPPORT"
+109-->[dev.rikka.shizuku:provider:13.1.5] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\2bc01b50e44f2dfdb44d574e960bc4ec\transformed\provider-13.1.5\AndroidManifest.xml:12:13-57
+110            android:value="true" />
+110-->[dev.rikka.shizuku:provider:13.1.5] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\2bc01b50e44f2dfdb44d574e960bc4ec\transformed\provider-13.1.5\AndroidManifest.xml:13:13-33
+111
+112        <receiver
+112-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\e07a52c7cfd749df660dabccf3462a77\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+113            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+113-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\e07a52c7cfd749df660dabccf3462a77\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+114            android:directBootAware="false"
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\e07a52c7cfd749df660dabccf3462a77\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+115            android:enabled="true"
+115-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\e07a52c7cfd749df660dabccf3462a77\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+116            android:exported="true"
+116-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\e07a52c7cfd749df660dabccf3462a77\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+117            android:permission="android.permission.DUMP" >
+117-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\e07a52c7cfd749df660dabccf3462a77\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+118            <intent-filter>
+118-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\e07a52c7cfd749df660dabccf3462a77\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+119                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+119-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\e07a52c7cfd749df660dabccf3462a77\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+119-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\e07a52c7cfd749df660dabccf3462a77\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+120            </intent-filter>
+121            <intent-filter>
+121-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\e07a52c7cfd749df660dabccf3462a77\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+122                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+122-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\e07a52c7cfd749df660dabccf3462a77\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+122-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\e07a52c7cfd749df660dabccf3462a77\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+123            </intent-filter>
+124            <intent-filter>
+124-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\e07a52c7cfd749df660dabccf3462a77\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+125                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+125-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\e07a52c7cfd749df660dabccf3462a77\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+125-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\e07a52c7cfd749df660dabccf3462a77\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+126            </intent-filter>
+127            <intent-filter>
+127-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\e07a52c7cfd749df660dabccf3462a77\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+128                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+128-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\e07a52c7cfd749df660dabccf3462a77\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+128-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Administrator\.gradle\caches\9.6.0\transforms\e07a52c7cfd749df660dabccf3462a77\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+129            </intent-filter>
+130        </receiver>
+131    </application>
+132
+133</manifest>
